@@ -1,0 +1,1 @@
+{"version":3,"file":"reading-time.d.ts","sourceRoot":"","sources":["../../src/plugins/reading-time.ts"],"names":[],"mappings":"AAAA,OAAO,KAAK,EAAmC,aAAa,EAAE,MAAM,YAAY,CAAC;AAEjF,MAAM,WAAW,kBAAkB;IAClC,cAAc,CAAC,EAAE,MAAM,CAAC;IACxB,aAAa,CAAC,EAAE,MAAM,CAAC;IACvB,QAAQ,CAAC,EAAE,MAAM,CAAC;CAClB;AAqDD;;GAEG;AACH,eAAO,MAAM,iBAAiB,EAAE,aAAa,CAAC,kBAAkB,CA2B/D,CAAC"}
